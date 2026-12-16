@@ -1,3 +1,6 @@
+HI THERE !!
+
+
 1. Who I Am: I am a 3rd-year B.E. Electronics and Communication Engineering (ECE) student with a strong interest in cloud infrastructure, Linux administration, and computer networking.
 
 2. Technical Skills: I practice hands-on labs with AWS (EC2, VPC, IAM, S3), Linux (Ubuntu & Kali), computer networking (VLANs, STP), Docker, Git, and Python.
