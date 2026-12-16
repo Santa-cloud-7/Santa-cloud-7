@@ -9,7 +9,7 @@ HI THERE !!
 
 4. Career Goal: I am looking for internship opportunities in Cloud Support, Linux Administration, Networking, or Cloud Infrastructure where I can learn from real production environments and contribute to a technical team.
 
-5. Let's Connect: Feel free to message me here on LinkedIn, check out my projects on GitHub [https://github.com/Santa-cloud-7]or reach me at santa55555zz@gmail.com
+5. Let's Connect: Feel free to message me here on LinkedIn, check out my projects on GitHub [https://github.com/Santa-cloud-7] or reach me at santa55555zz@gmail.com
 
 <!--
 **Santa-cloud-7/Santa-cloud-7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
